@@ -1,0 +1,10 @@
+Dimension,Group,N,Actual Dropout%
+IMD Band,0-10%,569,27.2
+IMD Band,10-20%,577,27.4
+IMD Band,20-30%,620,30.5
+IMD Band,30-40%,631,31.2
+IMD Band,40-50%+,627,32.4
+Gender,Female,2937,30.9
+Gender,Male,3582,31.3
+Disability,No Disability,5901,30.0
+Disability,Disability,618,42.2

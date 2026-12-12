@@ -1,0 +1,4 @@
+Cluster,Label,N Students,Dropout Rate,Avg Score,Total Clicks,Days Active,Engagement Slope,Recommendation
+0,Steady Learner,20318,23.0%,71.6,936,55.8,0.72,Consistent engagement and average scores. Encourage participation in discussion forums and collaborative study sessions.
+1,High-Risk Disengaged,6210,78.0%,1.5,64,3.9,0.02,Immediate outreach recommended. Assign a peer mentor and provide structured weekly check-ins. Offer flexible assessment deadlines.
+2,High Achiever,6065,9.0%,79.6,"4,747",150.5,0.80,"On track for Pass/Distinction. Offer enrichment resources, advanced reading, and leadership opportunities in study groups."

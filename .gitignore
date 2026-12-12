@@ -1,0 +1,48 @@
+# ---------- Raw and generated data ----------
+# Ignore every CSV, then keep the three small result files
+*.csv
+!phase3_cluster_profiles.csv
+!phase3_model_metrics.csv
+!phase6_bias_summary.csv
+
+*.xlsx
+*.zip
+*.rar
+*.pkl
+OULAD.names
+uci-open-university-learning-analytics-dataset/
+
+# ---------- Charts ----------
+# Ignore PNGs in the root folder only; copy key ones into figures/
+/*.png
+
+# ---------- Course submissions and personal files ----------
+NguyenMinhHoang_*
+Portfolio_Proposal_*
+Proposal.docx
+Project Plan.txt
+Summary.txt
+topics.pdf
+Criterion.pdf
+CLAUDE.md
+Output_Phase*.txt
+*.mp4
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# ---------- Spark ----------
+spark-warehouse/
+metastore_db/
+derby.log
+
+# ---------- Editor / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
